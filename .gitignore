@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.log
+
+# Generated outputs (figures are committed; everything else is regeneratable)
+figures/*.pdf
+figures/*.svg
+figures/_cache/
+
+# Training outputs (checkpoints + samples + per-run logs)
+runs/
+
+# Cached datasets and intermediate workspace
+data/cifar10/
+data/ood_cache/
+fid_workspace/

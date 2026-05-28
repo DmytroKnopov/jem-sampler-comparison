@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "JEM Sampler Comparison"
+authors:
+  - family-names: Knopov
+    given-names: Dmytro
+    orcid: "https://orcid.org/0009-0009-9958-5793"
+    affiliation: "National University of Kyiv-Mohyla Academy, Faculty of Computer Sciences, Department of Mathematics"
+license: MIT
+repository-code: "https://github.com/DmytroKnopov/jem-sampler-comparison"
