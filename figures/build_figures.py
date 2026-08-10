@@ -39,10 +39,10 @@ def figure6(out: Path):
 
     fig, ax = plt.subplots(figsize=(7.8, 4.4), dpi=150)
     sgld_patch = ax.axvspan(*sgld_band, color="#1f77b4", alpha=0.18,
-                             label=f"SGLD between-seed range "
+                             label=f"SGLD between-run range "
                                    f"[{sgld_band[0]:+.3f}; {sgld_band[1]:+.3f}]")
     pc_patch = ax.axvspan(*pc_band, color="#d62728", alpha=0.18,
-                           label=f"PC between-seed range "
+                           label=f"PC between-run range "
                                  f"[{pc_band[0]:+.3f}; {pc_band[1]:+.3f}]")
     ax.axvline(0, color="0.4", linewidth=0.8)
 
@@ -59,7 +59,7 @@ def figure6(out: Path):
     ax.set_yticklabels([label for _, label in cross])
     ax.invert_yaxis()
     ax.set_xlabel(r"$\Delta$ macro-5 OOD AUROC (PC $-$ SGLD)")
-    ax.set_title("Cross-method delta and within-method between-seed range\n"
+    ax.set_title("Cross-method delta and within-method between-run range\n"
                  "(margin-10 checkpoints, paired bootstrap 95% CI)", fontsize=10)
     ax.grid(True, axis="x", alpha=0.25, linestyle="--", linewidth=0.5)
     ax.legend(handles=[sgld_patch, pc_patch], loc="upper center",

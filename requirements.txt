@@ -4,6 +4,7 @@ numpy>=1.21
 scikit-learn>=1.0
 matplotlib>=3.5
 tqdm>=4.62
-scipy>=1.7
+scipy>=1.7,<1.16  # pytorch-fid uses linalg.sqrtm(disp=...), removed in SciPy 1.16
 pytorch-fid>=0.3.0
 Pillow>=9.0
+clean-fid>=0.1.35  # KID for the cold-start generation protocol

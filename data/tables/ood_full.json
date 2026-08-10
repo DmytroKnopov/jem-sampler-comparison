@@ -1,4 +1,189 @@
 {
+  "pc_seed42_ckpt_ep089_static": {
+    "cifar100": {
+      "auroc": 0.6095533399999999,
+      "aupr": 0.6004502492533449,
+      "energy_in_mean": -0.31407574604508115,
+      "energy_out_mean": -0.18625104302155088,
+      "inverted": false
+    },
+    "dtd": {
+      "auroc": 0.6994942021276596,
+      "aupr": 0.4028408375736161,
+      "energy_in_mean": -0.31407574604508115,
+      "energy_out_mean": 0.2291268855625605,
+      "inverted": false
+    },
+    "isun": {
+      "auroc": 0.7996297142857143,
+      "aupr": 0.79774352934985,
+      "energy_in_mean": -0.31407574604508115,
+      "energy_out_mean": 0.5962487456304052,
+      "inverted": false
+    },
+    "lsun": {
+      "auroc": 0.7892519,
+      "aupr": 0.7979360721369215,
+      "energy_in_mean": -0.31407574604508115,
+      "energy_out_mean": 0.3890710084852297,
+      "inverted": false
+    },
+    "svhn": {
+      "auroc": 0.5027344595113706,
+      "aupr": 0.7139787464225602,
+      "energy_in_mean": -0.31407574604508115,
+      "energy_out_mean": -0.33260850656669794,
+      "inverted": true
+    }
+  },
+  "pc_seed123_ckpt_ep089_static": {
+    "cifar100": {
+      "auroc": 0.60325339,
+      "aupr": 0.5861219207444578,
+      "energy_in_mean": -0.34221905574567063,
+      "energy_out_mean": -0.19070842605677898,
+      "inverted": false
+    },
+    "dtd": {
+      "auroc": 0.7042137765957447,
+      "aupr": 0.3712764586878676,
+      "energy_in_mean": -0.34221905574567063,
+      "energy_out_mean": 0.18834598066274105,
+      "inverted": false
+    },
+    "isun": {
+      "auroc": 0.764692711484594,
+      "aupr": 0.7644423983632949,
+      "energy_in_mean": -0.34221905574567063,
+      "energy_out_mean": 0.4156173179668429,
+      "inverted": false
+    },
+    "lsun": {
+      "auroc": 0.749811915,
+      "aupr": 0.7610021143731333,
+      "energy_in_mean": -0.34221905574567063,
+      "energy_out_mean": 0.2679280288401991,
+      "inverted": false
+    },
+    "svhn": {
+      "auroc": 0.6041203614781806,
+      "aupr": 0.752096298967291,
+      "energy_in_mean": -0.34221905574567063,
+      "energy_out_mean": -0.2409545841966016,
+      "inverted": false
+    }
+  },
+  "sgld_seed42_ckpt_ep089_static": {
+    "cifar100": {
+      "auroc": 0.61540043,
+      "aupr": 0.6046107309348903,
+      "energy_in_mean": -0.30956874351234054,
+      "energy_out_mean": -0.16592723943811144,
+      "inverted": false
+    },
+    "dtd": {
+      "auroc": 0.7031625531914893,
+      "aupr": 0.40264518375888647,
+      "energy_in_mean": -0.30956874351234054,
+      "energy_out_mean": 0.29078787908854675,
+      "inverted": false
+    },
+    "isun": {
+      "auroc": 0.8131753389355743,
+      "aupr": 0.806288589350015,
+      "energy_in_mean": -0.30956874351234054,
+      "energy_out_mean": 0.6245793902183197,
+      "inverted": false
+    },
+    "lsun": {
+      "auroc": 0.8047117500000001,
+      "aupr": 0.8058691258896084,
+      "energy_in_mean": -0.30956874351234054,
+      "energy_out_mean": 0.41860237202733985,
+      "inverted": false
+    },
+    "svhn": {
+      "auroc": 0.49920642862630604,
+      "aupr": 0.7096719359355567,
+      "energy_in_mean": -0.30956874351234054,
+      "energy_out_mean": -0.3310416965364616,
+      "inverted": true
+    }
+  },
+  "sgld_seed123_ckpt_ep089_static": {
+    "cifar100": {
+      "auroc": 0.63973267,
+      "aupr": 0.6169286517804493,
+      "energy_in_mean": -0.21648676982215256,
+      "energy_out_mean": -0.060910807792583364,
+      "inverted": false
+    },
+    "dtd": {
+      "auroc": 0.7447010638297872,
+      "aupr": 0.43363578983434153,
+      "energy_in_mean": -0.21648676982215256,
+      "energy_out_mean": 0.3890532358591643,
+      "inverted": false
+    },
+    "isun": {
+      "auroc": 0.7968385210084034,
+      "aupr": 0.7932239724686794,
+      "energy_in_mean": -0.21648676982215256,
+      "energy_out_mean": 0.5109728897219336,
+      "inverted": false
+    },
+    "lsun": {
+      "auroc": 0.783798555,
+      "aupr": 0.7914296505033365,
+      "energy_in_mean": -0.21648676982215256,
+      "energy_out_mean": 0.3532767556657025,
+      "inverted": false
+    },
+    "svhn": {
+      "auroc": 0.5149513886754763,
+      "aupr": 0.702234121717141,
+      "energy_in_mean": -0.21648676982215256,
+      "energy_out_mean": -0.2322370618600335,
+      "inverted": true
+    }
+  },
+  "pc_seed42_ckpt_ep104_static": {
+    "cifar100": {
+      "auroc": 0.633355815,
+      "aupr": 0.6162921418896397,
+      "energy_in_mean": -0.34759252038590205,
+      "energy_out_mean": -0.09666174388978398,
+      "inverted": false
+    },
+    "dtd": {
+      "auroc": 0.7358632446808512,
+      "aupr": 0.4067625682688179,
+      "energy_in_mean": -0.34759252038590205,
+      "energy_out_mean": 0.37897090198041156,
+      "inverted": false
+    },
+    "isun": {
+      "auroc": 0.7726464985994397,
+      "aupr": 0.7671339764137427,
+      "energy_in_mean": -0.34759252038590205,
+      "energy_out_mean": 0.5946679722130721,
+      "inverted": false
+    },
+    "lsun": {
+      "auroc": 0.760394945,
+      "aupr": 0.7648763453953172,
+      "energy_in_mean": -0.34759252038590205,
+      "energy_out_mean": 0.4155713292538421,
+      "inverted": false
+    },
+    "svhn": {
+      "auroc": 0.6143908189920099,
+      "aupr": 0.7610923383259792,
+      "energy_in_mean": -0.34759252038590205,
+      "energy_out_mean": -0.19544098355369321,
+      "inverted": false
+    }
+  },
   "pc_seed123_ckpt_ep104_static": {
     "cifar100": {
       "auroc": 0.6390639300000001,
@@ -70,6 +255,43 @@
       "aupr": 0.7181916040747954,
       "energy_in_mean": -0.25917689426193535,
       "energy_out_mean": -0.20461765525820413,
+      "inverted": false
+    }
+  },
+  "sgld_seed123_ckpt_ep104_static": {
+    "cifar100": {
+      "auroc": 0.60978845,
+      "aupr": 0.5953056368765021,
+      "energy_in_mean": -0.14702324769124533,
+      "energy_out_mean": 0.11708318951906403,
+      "inverted": false
+    },
+    "dtd": {
+      "auroc": 0.739668829787234,
+      "aupr": 0.41527001729294655,
+      "energy_in_mean": -0.14702324769124533,
+      "energy_out_mean": 0.8801419481709402,
+      "inverted": false
+    },
+    "isun": {
+      "auroc": 0.7516961960784313,
+      "aupr": 0.7573447993940705,
+      "energy_in_mean": -0.14702324769124533,
+      "energy_out_mean": 1.1345078437847376,
+      "inverted": false
+    },
+    "lsun": {
+      "auroc": 0.7318989899999999,
+      "aupr": 0.750735564990966,
+      "energy_in_mean": -0.14702324769124533,
+      "energy_out_mean": 0.8667731575282523,
+      "inverted": false
+    },
+    "svhn": {
+      "auroc": 0.5802399469883219,
+      "aupr": 0.733549848264833,
+      "energy_in_mean": -0.14702324769124533,
+      "energy_out_mean": -0.062257623479659505,
       "inverted": false
     }
   },

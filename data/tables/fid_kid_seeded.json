@@ -1,0 +1,53 @@
+{
+  "protocol": "cold-start generation, 10000 samples, 1000 grad evals, paired initial-noise seeds 0/1/2",
+  "checkpoint": "SGLD seed 42, epoch 105 (ckpt_ep104)",
+  "per_seed": {
+    "0": {
+      "sgld": {
+        "fid": 52.868831874618024,
+        "kid": 0.03771626204252243
+      },
+      "pc": {
+        "fid": 57.47124742705506,
+        "kid": 0.04192056134343147
+      }
+    },
+    "1": {
+      "sgld": {
+        "fid": 52.77960877403996,
+        "kid": 0.03724309802055359
+      },
+      "pc": {
+        "fid": 57.993106904465094,
+        "kid": 0.04263300076127052
+      }
+    },
+    "2": {
+      "sgld": {
+        "fid": 53.01203782186104,
+        "kid": 0.037092424929142
+      },
+      "pc": {
+        "fid": 57.80481699092445,
+        "kid": 0.042546723037958145
+      }
+    }
+  },
+  "summary": {
+    "sgld_fid_mean": 52.886826156839675,
+    "sgld_fid_sd": 0.11725468524651123,
+    "pc_fid_mean": 57.75639044081487,
+    "pc_fid_sd": 0.2642785965743441,
+    "delta_fid_mean": 4.869564283975194,
+    "delta_fid_sd": 0.3126938513692868,
+    "delta_fid_min": 4.602415552437037,
+    "delta_fid_max": 5.213498130425137,
+    "sgld_kid_mean": 0.037350594997406006,
+    "sgld_kid_sd": 0.0003255148015559574,
+    "pc_kid_mean": 0.04236676171422005,
+    "pc_kid_sd": 0.00038882134657691785,
+    "delta_kid_mean": 0.005016166716814041,
+    "delta_kid_sd": 0.0007038346514731663
+  },
+  "metrics": "FID via pytorch-fid (2048-dim Inception pool3); KID via clean-fid"
+}

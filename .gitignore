@@ -33,4 +33,5 @@ runs/
 # Cached datasets and intermediate workspace
 data/cifar10/
 data/ood_cache/
+data/coldstart_workspace/
 fid_workspace/

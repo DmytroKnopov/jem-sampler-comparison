@@ -1,10 +1,35 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite this repository."
 title: "JEM Sampler Comparison"
+abstract: >-
+  Reproduction code and per-image score data for a replication study comparing
+  stochastic gradient Langevin dynamics with a fixed-noise Predictor-Corrector
+  adaptation in canonical Joint Energy-Based Models on CIFAR-10.
 authors:
   - family-names: Knopov
     given-names: Dmytro
     orcid: "https://orcid.org/0009-0009-9958-5793"
     affiliation: "National University of Kyiv-Mohyla Academy, Faculty of Computer Sciences, Department of Mathematics"
+keywords:
+  - energy-based models
+  - Joint Energy-Based Model
+  - Langevin dynamics
+  - out-of-distribution detection
+  - replication study
 license: MIT
 repository-code: "https://github.com/DmytroKnopov/jem-sampler-comparison"
+preferred-citation:
+  type: article
+  title: >-
+    Comparing SGLD and a fixed-noise Predictor-Corrector adaptation in canonical
+    Joint Energy-Based Models on CIFAR-10
+  authors:
+    - family-names: Knopov
+      given-names: Dmytro
+      orcid: "https://orcid.org/0009-0009-9958-5793"
+  year: 2026
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2608.05025
+      description: arXiv preprint
+  notes: "Under review."
