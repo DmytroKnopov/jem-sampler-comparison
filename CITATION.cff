@@ -17,7 +17,17 @@ keywords:
   - out-of-distribution detection
   - replication study
 license: MIT
+version: "0.1.0"
+date-released: "2026-08-10"
 repository-code: "https://github.com/DmytroKnopov/jem-sampler-comparison"
+doi: 10.5281/zenodo.21872468
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21872468
+    description: Concept DOI, always resolving to the latest version
+  - type: doi
+    value: 10.5281/zenodo.21872469
+    description: Archived snapshot v0.1.0, accompanying the manuscript
 preferred-citation:
   type: article
   title: >-

@@ -1,5 +1,7 @@
 # JEM Sampler Comparison
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21872468.svg)](https://doi.org/10.5281/zenodo.21872468)
+
 Reproduction code and data for the paper
 
 > *Comparing SGLD and a fixed-noise Predictor-Corrector adaptation in canonical
@@ -161,7 +163,10 @@ outlier-buffer mechanism (epochs 116, 122, 132, 115).
 }
 ```
 
-A versioned Zenodo snapshot will be linked here on the first tagged release.
+This repository is archived on Zenodo. The concept DOI
+[10.5281/zenodo.21872468](https://doi.org/10.5281/zenodo.21872468) always
+resolves to the latest version; the snapshot accompanying the manuscript is
+[10.5281/zenodo.21872469](https://doi.org/10.5281/zenodo.21872469) (v0.1.0).
 
 ## License
 
