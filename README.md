@@ -60,15 +60,15 @@ These read the score dumps in `data/ood_scores/` and reproduce the paper's
 statistics:
 
 * method shift PC - SGLD on macro-5 AUROC at the margin-10 checkpoints:
-  **+0.006**, hierarchical (seed x image) 95% CI **[-0.005, +0.016]**;
+  **+0.0056**, hierarchical (seed x image) 95% CI **[-0.0046, +0.0161]**;
 * Welch TOST at the +/-0.01 margin: ***p* = 0.33** (df = 1.21, underpowered at
   *n* = 2 runs per method);
-* fixed-epoch comparison: **-0.009** at epoch 90 and **+0.018** at epoch 105 --
+* fixed-epoch comparison: **-0.0089** at epoch 90 and **+0.0182** at epoch 105 --
   the estimated difference changes sign between two common epochs, because at a
   shared epoch the four runs sit at different distances from their own
   divergence points;
 * sensitivity: freezing the seeds and resampling images alone yields
-  **[+0.004, +0.007]**, which would misleadingly exclude zero -- per-image
+  **[+0.0040, +0.0073]**, which would misleadingly exclude zero -- per-image
   intervals at fixed checkpoints are not method-level evidence.
 
 Cold-start generation quality (`data/tables/fid_kid_seeded.json`) is the one
@@ -136,18 +136,25 @@ Re-run the local analyses afterwards to refresh the tables.
 
 ## Headline results
 
-| Run | Accuracy | Buffer-FID | macro-5 OOD AUROC (margin-10) |
-|---|---:|---:|---:|
-| SGLD @ seed 42  (epoch 105) | 92.88% | 44.46 | 0.700 |
-| SGLD @ seed 123 (epoch 110) | 92.45% | 45.02 | 0.705 |
-| PC   @ seed 42  (epoch 120) | 92.80% | 45.08 | 0.700 |
-| PC   @ seed 123 (epoch 105) | 92.85% | 45.61 | 0.715 |
+| Run | margin-10 checkpoint | macro-5 OOD AUROC |
+|---|---|---:|
+| SGLD @ seed 42  | epoch 105 | 0.6998 |
+| SGLD @ seed 123 | epoch 110 | 0.7047 |
+| PC   @ seed 42  | epoch 120 | 0.7003 |
+| PC   @ seed 123 | epoch 105 | 0.7155 |
+
+Canonical reconstruction quality is measured at a different checkpoint -- each
+run's *last-stable* one, the last saved checkpoint before divergence -- so it is
+reported separately rather than in the table above: 92.88% test accuracy with
+buffer-FID 44.46 at epoch 105 (seed 42) and 92.45% with 45.02 at epoch 120
+(seed 123), against the canonical 92.90% and 38.40. The two PC runs reach
+comparable peak accuracies, 92.81% and 92.85%.
 
 All four runs diverge late with the signature of the Grathwohl Appendix H.3
 outlier-buffer mechanism (epochs 116, 122, 132, 115).
 
 > The macro-5 column is reproducible from the shipped score dumps via the
-> quick-verification commands above. Accuracy and Buffer-FID come from the
+> quick-verification commands above. Accuracy and buffer-FID come from the
 > training logs and replay buffers (not shipped); regenerating them requires
 > the full retraining recipe.
 

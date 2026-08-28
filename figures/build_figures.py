@@ -40,10 +40,10 @@ def figure6(out: Path):
     fig, ax = plt.subplots(figsize=(7.8, 4.4), dpi=150)
     sgld_patch = ax.axvspan(*sgld_band, color="#1f77b4", alpha=0.18,
                              label=f"SGLD between-run range "
-                                   f"[{sgld_band[0]:+.3f}; {sgld_band[1]:+.3f}]")
+                                   f"[{sgld_band[0]:+.4f}; {sgld_band[1]:+.4f}]")
     pc_patch = ax.axvspan(*pc_band, color="#d62728", alpha=0.18,
                            label=f"PC between-run range "
-                                 f"[{pc_band[0]:+.3f}; {pc_band[1]:+.3f}]")
+                                 f"[{pc_band[0]:+.4f}; {pc_band[1]:+.4f}]")
     ax.axvline(0, color="0.4", linewidth=0.8)
 
     y = np.arange(len(cross))
